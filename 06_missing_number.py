@@ -29,7 +29,27 @@ print("Missing number:", find_missing_number(arr2))
 
 # -------------------- Practice Exercise --------------------
 # Try solving the same problem using XOR (very efficient approach)
+def find_missing_number(arr):
 
+    n = len(arr) + 1
+
+    xor_all = 0
+    xor_arr = 0
+
+    # XOR all numbers from 1 to n
+    for i in range(1, n + 1):
+        xor_all ^= i
+
+    # XOR all elements in the array
+    for num in arr:
+        xor_arr ^= num
+
+    return xor_all ^ xor_arr
+
+
+arr = [1, 2, 4, 5, 6]
+
+print("Missing number:", find_missing_number(arr))
 
 # ====================== AI PROMPT ======================
 # Copy the prompt below and paste it to any AI
