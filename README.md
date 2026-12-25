@@ -1,4 +1,4 @@
-# DAY_4-DSA-Basics
+# Day_4-DSA-Basics
 
 # File: 05_prefix_sum.py
 # Topic: Prefix Sum technique
